@@ -15,7 +15,7 @@ Make sure you have the following installed:
 
 - PHP >= 8.0
 - Composer
-- MySQL / MariaDB
+- MySQL
 - Laravel CLI (optional)
 - Postman (for API testing)
 
